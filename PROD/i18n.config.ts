@@ -1,0 +1,80 @@
+ 
+
+import en from "./locales/en.json"
+import sr from "./locales/sr.json"
+
+export default defineI18nConfig(() => ({
+  fallbackLocale: 'sr',
+  legacy: false,
+  locale: 'sr',
+    messages: {
+        en: {
+          welcome: 'Welcome',
+          description: 'Prices on the markets - livestock, fruits, vegetables, cereals',
+          title: 'Prices on the markets',
+          description_meta: 'Prices on the markets - livestock, fruits, vegetables, cereals',
+          site_name: 'Prices on the markets',
+          select_year: 'Select year',
+          select_week: 'Select week',
+          weeks : 'Price for the week from',
+          source: 'Source',
+          customer: 'Customers',
+          markets: 'Price on the market:',
+          farm : 'Farm prices :',
+          silo: 'Silo prices:',
+          retail: 'Retail prices:',
+          offer: 'offer on the markets in Serbia',
+          look: 'look at everything',
+          livestock: 'Prices on livestock markets:',
+          slaughterhouses : 'Prices in slaughterhouses:',
+          table_slaughterhouses : 'Prices - slaughterhouses',
+          weight: 'weight',
+          breed : 'breed',
+          belgrade : 'Belgrade',
+          price_market : 'price-markets',
+          price_market_kv : 'Price on the market(kvantaš):',
+          price_market_kv_table : 'price-markets(kvantaš)',
+          packing: 'packing',
+          unit: 'unit',
+          household: 'price-household',
+          silos: 'price-silos',
+          price_retail: 'price-retail',
+          back_to_page: 'back to page',
+        },
+        sr: {
+          welcome: 'Bienvenido',
+          description: 'Cene i oglasi na pijacama - stoka, voće, povrće, žitarice',
+          title: 'Cene na pijacama - stoka, voće, povrće, žitarice',
+          description_meta: 'Cena voća, povrća, stoke, žitarica na pijacama. Bolesti, korovi, insekti, zaštita od bolesti. Imena životinja. Kalendar okota životinja, zelenih i stočnih pijaca.',
+          select_year: 'Izaberi godinu',
+          select_week: 'Izaberi nedelju',
+          weeks : 'Cena za nedelju od',
+          source: 'Izvor',
+          customer: 'Korisnici',
+          markets: 'Cene na pijacama:',
+          farm : 'Cene gazdinstvo:',
+          silo: 'Cene silos:',
+          retail: 'Cene maloprodaja:',
+          offer: 'ponuda na pijacama u Srbiji',
+          look: 'pogledaj sve',
+          livestock: 'Cene na stočnim pijacama:',
+          slaughterhouses : 'Cene u klanicama:',
+          table_slaughterhouses : 'Cena - klanice',
+          weight: 'težina',
+          breed : 'rasa',
+          belgrade : 'Beograd',
+          price_market : 'cena-pijace',
+          packing: 'pakovanje',
+          unit: 'JM',
+          household: 'cene-gazdinstvo',
+          silos: 'cene-silos',
+          price_retail: 'cene-maloprodaja',
+          price_market_kv : 'Cene na kvantašu:',
+          price_market_kv_table : 'cena-kvantaš',
+          site_name: 'Cene na pijacama',
+          back_to_page: 'nazad na stranicu'
+  
+        }
+      }
+  
+}))
